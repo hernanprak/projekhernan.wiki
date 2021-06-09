@@ -1,0 +1,1 @@
+Pada minggu pertama saya telah membuat gambaran design web, kemudian untuk selanjutnya saya membuat hasil kodingan untuk mengakses halaman web yang nantinya akan menjadi home page. Disini terlihat beragam fitur seperti login, register serta forgot.
